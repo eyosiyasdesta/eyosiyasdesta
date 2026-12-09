@@ -1,4 +1,4 @@
-<h1 align="center">Eyosiyas Desta — Software Engineer</h1>
+<h1 align="center">Eyosiyas Desta — Software Engineering Student</h1>
 
 <p align="center">Full-Stack Developer</p>
 <p align="center">I build products end-to-end, from React interfaces to the APIs and databases underneath them.</p>

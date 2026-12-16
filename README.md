@@ -68,8 +68,7 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top"><h3><a href="https://github.com/eyosiyasdesta/Apple-page-clone-react">Apple-page-clone-react</a></h3><p>Apple home page clone in React (Vite), built to practice components, props and data files.</p><p><sub>React · JavaScript</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/eyosiyasdesta/hello-csec">hello-csec</a></h3><p>Web dev practice for the CSEC entrance prep.</p><p><sub>HTML · CSS</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/eyosiyasdesta/eyosiyasdesta.github.io">eyosiyasdesta.github.io</a></h3><p>My portfolio site, hosted on GitHub Pages.</p><p><sub>JavaScript</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/eyosiyasdesta/REPO-NAME">Marketto</a></h3><p>Full-stack e-commerce app with JWT auth, cart and product catalog. Spring Boot + PostgreSQL backend, React frontend.</p><p><sub>React · Vite · Spring Boot · PostgreSQL · JWT</sub></p></td><td width="33%" valign="top"><h3><a href="https://github.com/eyosiyasdesta/eyosiyasdesta.github.io">eyosiyasdesta.github.io</a></h3><p>My portfolio site, hosted on GitHub Pages.</p><p><sub>JavaScript</sub></p></td>
 </tr>
 </table>
 

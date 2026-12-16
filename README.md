@@ -1,173 +1,113 @@
 <div align="center">
 
-# EYOSIYAS DESTA
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>ASPIRING FULL-STACK DEVELOPER · eyosiyasdesta</sub></p>
+<h1>Eyosiyas Desta</h1>
+<h2>Aspiring Full-Stack Developer</h2>
+<p>3rd-year Software Engineering student @ ASTU. Building full-stack projects with React, Node and Spring Boot, and learning in public.</p>
+<p><strong>● Currently building CampusFix</strong></p>
 
-### SOFTWARE ENGINEERING STUDENT · ASPIRING FULL-STACK DEVELOPER
-
-Building ideas into functional digital products.
-
-I work across the stack — crafting responsive interfaces, developing REST APIs, and designing database-driven applications.
-
-<br/>
-
-<a href="https://eyosiyasdesta.me/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-2DB8A0?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/eyosiyas-desta-73b593383/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:eyosiyasd475@gmail.com">
-  <img src="https://img.shields.io/badge/CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=2DB8A0&center=true&vCenter=true&width=600&lines=Building+full-stack+applications;Turning+ideas+into+real+products;Frontend+%7C+Backend+%7C+Databases;Always+learning.+Always+building." />
-
+<p><a href="https://github.com/eyosiyasdesta">GitHub</a> · <a href="https://eyosiyasdesta.me/">Portfolio</a> · <a href="https://www.linkedin.com/in/eyosiyas-desta-73b593383/">LinkedIn</a> · <a href="mailto:eyosiyasd475@gmail.com">Email</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/277135336?u=751558fa32e6666cc83a84c851a76b86cc3f2109&amp;v=4" width="180" alt="Eyosiyas Desta GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
----
+<h2>Quick snapshot</h2>
 
-## ✦ About Me
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Focus</h3><p>Full-stack web · React · Node/Express · Spring Boot</p></td>
+<td width="33%" valign="top"><h3>Learning now</h3><p>Go · REST APIs · MySQL/PostgreSQL · Git teamwork</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>132 contributions · 26 active days</p></td>
+</tr>
+</table>
 
-```yaml
-name: Eyosiyas Desta
-role: Software Engineering Student
-university: Adama Science and Technology University
-focus: Full-Stack Development
-frontend: React, JavaScript, HTML, CSS
-backend: Java, Spring Boot, Node.js, Express
-databases: PostgreSQL, MySQL
-currently: Building real-world applications
-mindset: Learn deeply. Build consistently.
-```
+<h2>Proof at a glance</h2>
 
-I enjoy understanding how software works beneath the surface — not just writing code, but understanding the architecture, logic, and systems that bring applications together.
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>9</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>132</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>26</strong><br /><sub>Active days</sub></td>
+<td width="25%" align="center"><strong>3rd yr</strong><br /><sub>Software Engineering</sub></td>
+</tr>
+</table>
 
-My goal is to become a well-rounded software engineer capable of taking an idea from concept to production.
-
----
-
-## ✦ Featured Projects
-
-A selection of applications and systems I've worked on.
-
-### 🏫 CampusFix
-
-**Campus Issue Reporting & Management System**
-
-A collaborative project designed to improve campus facilities management. Students can report issues such as broken equipment, Wi-Fi problems, plumbing, and damaged furniture. Other students can confirm existing reports, helping reduce duplicates and improve issue tracking.
-
-`REACT` `VITE` `TAILWIND CSS` `SPRING BOOT` `REST API`
-
----
-
-### 🛒 Marketto
-
-**Full-Stack E-Commerce Platform**
-
-A full-stack e-commerce application featuring authentication, shopping cart, checkout functionality, and product variants.
-
-`SPRING BOOT` `POSTGRESQL` `JWT` `HTML` `CSS` `JAVASCRIPT`
-
-[↗ Live Demo](https://marketto-three.vercel.app/)
-
----
-
-### 🍎 Apple Website Clone
-
-**Frontend Development**
-
-A recreation of Apple's homepage, built to practice modern frontend development and responsive user interfaces.
-
-`REACT` `VITE` `JAVASCRIPT`
-
-[↗ View Repository](https://github.com/eyosiyasdesta/Apple-page-clone-react)
-
----
-
-### 📚 Digital Library Management System
-
-**Library Management Application**
-
-A digital library management system with separate access for librarians and students.
-
-`JAVA` `SPRING BOOT` `REACT`
-
-[↗ View Repository](https://github.com/eyosiyasdesta/OIBSIP/tree/main/Java-Task5-DigitalLibraryManagementSystem)
-
----
-
-### 🎓 Students REST API
-
-**Backend Development**
-
-A CRUD-based REST API for managing student records using Express and MySQL.
-
-`NODE.JS` `EXPRESS` `MYSQL` `REST API`
-
-[↗ View Repository](https://github.com/eyosiyasdesta/express-mysql-CRUD-api)
-
----
-
-## ✦ Tech Stack
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,js,html,css,tailwind" />
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Eyosiyas Desta GitHub metrics" />
+</picture>
 </p>
 
-### Backend & Databases
+<h2>Selected work</h2>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,postgres,mysql" />
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&repos=eyosiyasdesta%2Fhello-csec%2Ceyosiyasdesta%2FApple-page-clone-react%2Ccampusfix-app%2Fcampusfix%2Ceyosiyasdesta%2Feyosiyasdesta.github.io&v=recruiter-projects-2&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&repos=eyosiyasdesta%2Fhello-csec%2Ceyosiyasdesta%2FApple-page-clone-react%2Ccampusfix-app%2Fcampusfix%2Ceyosiyasdesta%2Feyosiyasdesta.github.io&v=recruiter-projects-2&mode=dark" width="100%" alt="Eyosiyas Desta selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/campusfix-app/campusfix">CampusFix</a></h3>
+<p>Campus facility issue tracker with SLA escalation. Students report broken stuff, issues get tracked and escalated. Team of 2: React + Vite frontend (me), Spring Boot + PostgreSQL backend.</p>
+<p><sub>React · Vite · Tailwind · Spring Boot · PostgreSQL · PWA</sub></p>
+<p><a href="https://github.com/campusfix-app/campusfix">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/eyosiyasdesta/Apple-page-clone-react">Apple-page-clone-react</a></h3><p>Apple home page clone in React (Vite), built to practice components, props and data files.</p><p><sub>React · JavaScript</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/eyosiyasdesta/hello-csec">hello-csec</a></h3><p>Web dev practice for the CSEC entrance prep.</p><p><sub>HTML · CSS</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/eyosiyasdesta/eyosiyasdesta.github.io">eyosiyasdesta.github.io</a></h3><p>My portfolio site, hosted on GitHub Pages.</p><p><sub>JavaScript</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Eyosiyas Desta technology stack" />
+</picture>
 </p>
 
-### Development Tools
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>28% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>27% of public code</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>20% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>17% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>8% of public code</sub></td>
+</tr>
+</table>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
+<h2>Consistency</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Eyosiyas Desta contribution activity" />
+</picture>
 </p>
 
----
+<hr />
 
-## ✦ GitHub Analytics
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s build something</h2><p>Open to internships, junior full-stack roles and remote opportunities.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/eyosiyasdesta">GitHub</a> · <a href="mailto:eyosiyasd475@gmail.com">Email</a></td>
+</tr>
+</table>
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=eyosiyasdesta&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2DB8A0&icon_color=2DB8A0" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eyosiyasdesta&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2DB8A0" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=eyosiyasdesta&theme=tokyonight&hide_border=true&background=0D1117&ring=2DB8A0&fire=2DB8A0&currStreakLabel=2DB8A0" />
-
-</div>
-
----
-
-## ✦ Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=eyosiyasdesta&bg_color=0D1117&color=2DB8A0&line=2DB8A0&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-### BUILD. LEARN. REPEAT.
-
-*Good software is engineered, not just written.*
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=eyosiyasdesta&style=for-the-badge&color=2DB8A0&label=PROFILE+VIEWS" />
-
-**Let's build something meaningful.**
-
-</div>
+<p align="center"><sub>Eyosiyas Desta · profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>

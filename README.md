@@ -92,15 +92,6 @@
 </tr>
 </table>
 
-<h2>Consistency</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Eyosiyas Desta contribution activity" />
-</picture>
-</p>
-
 <hr />
 
 <table width="100%">
@@ -110,3 +101,13 @@
 </tr>
 </table>
 
+<h2>Consistency</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Eyosiyas Desta contribution activity" />
+</picture>
+</p>
+
+<p align="center"><sub>Eyosiyas Desta · profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>

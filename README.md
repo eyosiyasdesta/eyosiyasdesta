@@ -22,8 +22,8 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Focus</h3><p>Full-stack web · React · Node/Express · Spring Boot</p></td>
-<td width="33%" valign="top"><h3>Learning now</h3><p>Go · REST APIs · MySQL/PostgreSQL · Git teamwork</p></td>
+<td width="33%" valign="top"><h3>Focus</h3><p>Full-stack web · React · Node/Express · Spring Boot · Git · SQL databases</p></td>
+<td width="33%" valign="top"><h3>Learning now</h3><p>Go · REST APIs · Building real projects with a team</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>132 contributions · 26 active days</p></td>
 </tr>
 </table>

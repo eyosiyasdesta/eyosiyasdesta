@@ -1,66 +1,160 @@
-<h1 align="center">Eyosiyas Desta — Software Engineering Student</h1>
+ 
+<div align="center">
 
-<p align="center">Aspiring Full-Stack Developer</p>
-<p align="center">I build products end-to-end, from React interfaces to the APIs and databases underneath them.</p>
+# EYOSIYAS DESTA
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2DB8A0&center=true&vCenter=true&width=435&lines=Shipping+full-stack+products" />
+### SOFTWARE ENGINEERING STUDENT · ASPIRING FULL-STACK DEVELOPER
+
+Building ideas into functional digital products.
+
+I work across the stack — crafting responsive interfaces, developing REST APIs, and designing database-driven applications.
+
+<br/>
+
+<a href="https://eyosiyasdesta.me/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-2DB8A0?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/eyosiyas-desta-73b593383/">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:eyosiyasd475@gmail.com">
+  <img src="https://img.shields.io/badge/CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=2DB8A0&center=true&vCenter=true&width=600&lines=Building+full-stack+applications;Turning+ideas+into+real+products;Frontend+%7C+Backend+%7C+Databases;Always+learning.+Always+building." />
+
+</div>
+
+---
+
+## 01 / ABOUT ME
+
+```yaml
+name: Eyosiyas Desta
+role: Software Engineering Student
+university: Adama Science and Technology University
+focus: Full-Stack Development
+frontend: React, JavaScript, HTML, CSS
+backend: Java, Spring Boot, Node.js, Express
+databases: PostgreSQL, MySQL
+currently: Building real-world applications
+mindset: Learn deeply. Build consistently.
+```
+
+I enjoy understanding how software works beneath the surface — not just writing code, but understanding the architecture, logic, and systems that bring applications together.
+
+My goal is to become a well-rounded software engineer capable of taking an idea from concept to production.
+
+---
+
+## 02 / FEATURED PROJECTS
+
+A selection of applications and systems I've worked on.
+
+### 🛒 Marketto
+**Full-Stack E-Commerce Platform**
+
+A full-stack e-commerce application featuring authentication, shopping cart, checkout functionality, and product variants.
+
+`SPRING BOOT` `POSTGRESQL` `JWT` `HTML` `CSS` `JAVASCRIPT`
+
+[↗ Live Demo](https://marketto-three.vercel.app/)
+
+---
+
+### 🍎 Apple Website Clone
+**Frontend Development**
+
+A recreation of Apple's homepage, built to practice modern frontend development and responsive user interfaces.
+
+`REACT` `VITE` `JAVASCRIPT`
+
+[↗ View Repository](https://github.com/eyosiyasdesta/Apple-page-clone-react)
+
+---
+
+### 📚 Digital Library Management System
+**Library Management Application**
+
+A digital library management system with separate access for librarians and students.
+
+`JAVA` `SPRING BOOT` `REACT`
+
+[↗ View Repository](https://github.com/eyosiyasdesta/OIBSIP/tree/main/Java-Task5-DigitalLibraryManagementSystem)
+
+---
+
+### 🎓 Students REST API
+**Backend Development**
+
+A CRUD-based REST API for managing student records using Express and MySQL.
+
+`NODE.JS` `EXPRESS` `MYSQL` `REST API`
+
+[↗ View Repository](https://github.com/eyosiyasdesta/express-mysql-CRUD-api)
+
+---
+
+## 03 / TECHNOLOGY STACK
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,vite,js,html,css,tailwind" />
 </p>
 
-<p align="center">
-  <a href="https://eyosiyasdesta.me/"><img src="https://img.shields.io/badge/PORTFOLIO-eyosiyasdesta.me-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/eyosiyas-desta-73b593383/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:eyosiyasd475@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+### Backend & Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,postgres,mysql" />
+</p>
+
+### Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
 </p>
 
 ---
 
-## Featured Projects
+## 04 / GITHUB ANALYTICS
 
-| Project | Description | Stack |
-| ------- | ----------- | ----- |
-| [marketto](https://marketto-three.vercel.app/) | Full-stack e-commerce platform with auth, cart, checkout and product variants | Spring Boot, PostgreSQL, JWT, HTML/CSS/JS |
-| [Apple Clone](https://github.com/eyosiyasdesta/Apple-page-clone-react) | Apple home page clone | React, Vite |
-| [Library Management system](https://github.com/eyosiyasdesta/OIBSIP/tree/main/Java-Task5-DigitalLibraryManagementSystem). | Digital Library management system accessed as Librarian or student |Java(spring boot), react)
-| [Students API](https://github.com/eyosiyasdesta/express-mysql-CRUD-api) | CRUD REST API for students | Express, MySQL |
+<div align="center">
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=eyosiyasdesta&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2DB8A0&icon_color=2DB8A0" />
 
-## Tech Stack
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eyosiyasdesta&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2DB8A0" />
 
-**Frontend**&nbsp;
-![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/VITE-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<br/><br/>
 
-**Backend & Data**&nbsp;
-![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Node](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/EXPRESS.JS-000000?style=for-the-badge&logo=express&logoColor=white)
-![Postgres](https://img.shields.io/badge/POSTGRES-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<img width="70%" src="https://streak-stats.demolab.com?user=eyosiyasdesta&theme=tokyonight&hide_border=true&background=0D1117&ring=2DB8A0&fire=2DB8A0&currStreakLabel=2DB8A0" />
 
-**Tools**&nbsp;
-![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+</div>
 
 ---
 
-## GitHub Stats
+## 05 / CONTRIBUTION ACTIVITY
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=eyosiyasdesta&show_icons=true&theme=tokyonight" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eyosiyasdesta&layout=compact&theme=tokyonight" height="150" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=eyosiyasdesta&theme=tokyonight" />
-</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=eyosiyasdesta&bg_color=0D1117&color=2DB8A0&line=2DB8A0&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
-## Contribution Graph
+</div>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=eyosiyasdesta&theme=react-dark&hide_border=true" />
-</p>
+---
+
+<div align="center">
+
+### BUILD. LEARN. REPEAT.
+
+*Good software is engineered, not just written.*
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=eyosiyasdesta&style=for-the-badge&color=2DB8A0&label=PROFILE+VIEWS" />
+
+**Let's build something meaningful.**
+
+</div>

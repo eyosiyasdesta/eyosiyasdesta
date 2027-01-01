@@ -101,9 +101,15 @@
 </table>
 <h2>Consistency</h2>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/39d353/eyosiyasdesta" width="100%" alt="GitHub contribution chart" />
-</p>
+<details open>
+<summary>2027</summary>
+<img src="./graph-2027.svg" width="100%" alt="2027 contributions" />
+</details>
+
+<details>
+<summary>2026</summary>
+<img src="./graph-2026.svg" width="100%" alt="2026 contributions" />
+</details>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=eyosiyasdesta&theme=github-dark&hide_border=true" alt="GitHub streak" />

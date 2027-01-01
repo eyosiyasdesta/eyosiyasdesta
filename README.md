@@ -100,4 +100,12 @@
 </tr>
 </table>
 
+<h2>Consistency</h2>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=eyosiyasdesta&theme=github-dark&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=eyosiyasdesta&theme=github-compact&hide_border=true" width="100%" alt="Contribution activity graph" />
+</p>

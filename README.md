@@ -99,11 +99,12 @@
 <td width="38%" valign="middle" align="right"><a href="https://github.com/eyosiyasdesta">GitHub</a> · <a href="mailto:eyosiyasd475@gmail.com">Email</a></td>
 </tr>
 </table>
-
 <h2>Consistency</h2>
+
 <p align="center">
   <img src="https://ghchart.rshah.org/39d353/eyosiyasdesta" width="100%" alt="GitHub contribution chart" />
 </p>
+
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=eyosiyasdesta&theme=github-dark&hide_border=true" alt="GitHub streak" />
 </p>

@@ -100,19 +100,4 @@
 </tr>
 </table>
 
-<h2>Consistency</h2>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Eyosiyas Desta contribution activity" />
-</picture>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=eyosiyasdesta&theme=github-dark&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=eyosiyasdesta&theme=github-compact&hide_border=true" width="100%" alt="Contribution activity graph" />
-</p>

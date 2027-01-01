@@ -22,29 +22,10 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Focus</h3><p>Full-stack web · React · Node/Express · Spring Boot · Git · SQL databases</p></td>
-<td width="33%" valign="top"><h3>Learning now</h3><p>Go · REST APIs · Building real projects with a team</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>132 contributions · 26 active days</p></td>
+<td width="50%" valign="top"><h3>Focus</h3><p>Full-stack web · React · Node/Express · Spring Boot · Git · SQL databases</p></td>
+<td width="50%" valign="top"><h3>Learning now</h3><p>Go · REST APIs · Building real projects with a team</p></td>
 </tr>
 </table>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>9</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>132</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>26</strong><br /><sub>Active days</sub></td>
-<td width="25%" align="center"><strong>3rd yr</strong><br /><sub>Software Engineering</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=eyosiyasdesta&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F277135336%3Fu%3D751558fa32e6666cc83a84c851a76b86cc3f2109%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Eyosiyas Desta GitHub metrics" />
-</picture>
-</p>
 
 <h2>Selected work</h2>
 
@@ -99,6 +80,7 @@
 <td width="38%" valign="middle" align="right"><a href="https://github.com/eyosiyasdesta">GitHub</a> · <a href="mailto:eyosiyasd475@gmail.com">Email</a></td>
 </tr>
 </table>
+
 <h2>Consistency</h2>
 
 <details open>

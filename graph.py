@@ -60,6 +60,4 @@ svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180" font-fa
        + '</svg>')
 
 with open("graph-streak.svg", "w", encoding="utf-8") as out:
-    out.write(svg)erif" font-size="18" text-anchor="middle">'
-              f'<text x="110" y="52">🔥 Current: {run}</text>'
-              f'<text x="310" y="52">🏆 Longest: {best}</text></g></svg>')
+    out.write(svg)

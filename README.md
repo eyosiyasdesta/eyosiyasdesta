@@ -94,7 +94,7 @@
 </details>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=eyosiyasdesta&theme=github-dark&hide_border=true" alt="GitHub streak" />
+  <img src="./graph-streak.svg" alt="GitHub streak" />
 </p>
 
 <p align="center">
